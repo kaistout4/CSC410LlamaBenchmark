@@ -1,0 +1,485 @@
+{
+  "timestamp": "2025-12-01T23:14:11.946566",
+  "framework": "transformers",
+  "cost_per_hour": 1.82,
+  "system_info": {
+    "platform": "Linux",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "ram_gb": 15.62,
+    "python_version": "3.10.12",
+    "gpu": "NVIDIA L4",
+    "gpu_memory_gb": 21.96
+  },
+  "results": [
+    {
+      "test_name": "Short Response (100 tokens)",
+      "target_tokens": 100,
+      "actual_tokens": 124,
+      "latency_seconds": 8.01,
+      "ttft_seconds": 0.1,
+      "throughput_tokens_per_sec": 15.48,
+      "memory_peak_gb": 2.56,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 46.0,
+        "gpu_memory_used_mb": 7500.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 41.0
+      },
+      "cost_per_request": 0.004049,
+      "cost_per_token": 3.265e-05,
+      "prompt": "List 5 benefits of cloud computing. Be concise, use exactly ..."
+    },
+    {
+      "test_name": "Medium Response (250 tokens)",
+      "target_tokens": 250,
+      "actual_tokens": 292,
+      "latency_seconds": 16.05,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 18.19,
+      "memory_peak_gb": 2.57,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 46.0,
+        "gpu_memory_used_mb": 7528.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 45.0
+      },
+      "cost_per_request": 0.008115,
+      "cost_per_token": 2.779e-05,
+      "prompt": "Explain how neural networks work. Include: 1) basic concept,..."
+    },
+    {
+      "test_name": "Long Response (500 tokens)",
+      "target_tokens": 500,
+      "actual_tokens": 535,
+      "latency_seconds": 32.1,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 16.67,
+      "memory_peak_gb": 2.57,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 46.0,
+        "gpu_memory_used_mb": 7552.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 50.0
+      },
+      "cost_per_request": 0.016227,
+      "cost_per_token": 3.033e-05,
+      "prompt": "Write a technical article about microservices architecture. ..."
+    },
+    {
+      "test_name": "Very Long Response (1000 tokens)",
+      "target_tokens": 1000,
+      "actual_tokens": 1047,
+      "latency_seconds": 63.31,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 16.54,
+      "memory_peak_gb": 2.57,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 43.0,
+        "gpu_memory_used_mb": 7552.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 56.0
+      },
+      "cost_per_request": 0.032008,
+      "cost_per_token": 3.057e-05,
+      "prompt": "Provide a comprehensive guide to designing a scalable web ap..."
+    }
+  ],
+  "summary": {
+    "avg_latency": 29.8675,
+    "avg_ttft": 0.025,
+    "avg_throughput": 16.72,
+    "total_tokens": 1998,
+    "total_time": 119.47,
+    "total_cost": 0.060399,
+    "cost_per_1m_tokens": 30.229729729729733
+  }
+}
+{
+  "timestamp": "2025-12-01T23:19:04.353024",
+  "framework": "transformers",
+  "cost_per_hour": 1.82,
+  "system_info": {
+    "platform": "Linux",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "ram_gb": 15.62,
+    "python_version": "3.10.12",
+    "gpu": "NVIDIA L4",
+    "gpu_memory_gb": 21.96
+  },
+  "results": [
+    {
+      "test_name": "Short Response (100 tokens)",
+      "target_tokens": 100,
+      "actual_tokens": 124,
+      "latency_seconds": 8.2,
+      "ttft_seconds": 0.06,
+      "throughput_tokens_per_sec": 15.13,
+      "memory_peak_gb": 2.13,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 42.0,
+        "gpu_memory_used_mb": 7500.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 43.0
+      },
+      "cost_per_request": 0.004144,
+      "cost_per_token": 3.342e-05,
+      "prompt": "List 5 benefits of cloud computing. Be concise, use exactly ..."
+    },
+    {
+      "test_name": "Medium Response (250 tokens)",
+      "target_tokens": 250,
+      "actual_tokens": 292,
+      "latency_seconds": 16.44,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 17.76,
+      "memory_peak_gb": 2.14,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 45.0,
+        "gpu_memory_used_mb": 7528.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 47.0
+      },
+      "cost_per_request": 0.00831,
+      "cost_per_token": 2.846e-05,
+      "prompt": "Explain how neural networks work. Include: 1) basic concept,..."
+    },
+    {
+      "test_name": "Long Response (500 tokens)",
+      "target_tokens": 500,
+      "actual_tokens": 535,
+      "latency_seconds": 32.64,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 16.39,
+      "memory_peak_gb": 2.14,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 45.0,
+        "gpu_memory_used_mb": 7552.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 52.0
+      },
+      "cost_per_request": 0.016499,
+      "cost_per_token": 3.084e-05,
+      "prompt": "Write a technical article about microservices architecture. ..."
+    },
+    {
+      "test_name": "Very Long Response (1000 tokens)",
+      "target_tokens": 1000,
+      "actual_tokens": 1047,
+      "latency_seconds": 64.08,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 16.34,
+      "memory_peak_gb": 2.14,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 46.0,
+        "gpu_memory_used_mb": 7552.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 56.0
+      },
+      "cost_per_request": 0.032394,
+      "cost_per_token": 3.094e-05,
+      "prompt": "Provide a comprehensive guide to designing a scalable web ap..."
+    }
+  ],
+  "summary": {
+    "avg_latency": 30.34,
+    "avg_ttft": 0.015,
+    "avg_throughput": 16.405,
+    "total_tokens": 1998,
+    "total_time": 121.36,
+    "total_cost": 0.061347,
+    "cost_per_1m_tokens": 30.704204204204203
+  }
+}
+{
+  "timestamp": "2025-12-01T23:22:57.116904",
+  "framework": "transformers",
+  "cost_per_hour": 1.82,
+  "system_info": {
+    "platform": "Linux",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "ram_gb": 15.62,
+    "python_version": "3.10.12",
+    "gpu": "NVIDIA L4",
+    "gpu_memory_gb": 21.96
+  },
+  "results": [
+    {
+      "test_name": "Short Response (100 tokens)",
+      "target_tokens": 100,
+      "actual_tokens": 124,
+      "latency_seconds": 7.76,
+      "ttft_seconds": 0.06,
+      "throughput_tokens_per_sec": 15.99,
+      "memory_peak_gb": 1.6,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 45.0,
+        "gpu_memory_used_mb": 7500.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 47.0
+      },
+      "cost_per_request": 0.003921,
+      "cost_per_token": 3.162e-05,
+      "prompt": "List 5 benefits of cloud computing. Be concise, use exactly ..."
+    },
+    {
+      "test_name": "Medium Response (250 tokens)",
+      "target_tokens": 250,
+      "actual_tokens": 292,
+      "latency_seconds": 16.38,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 17.82,
+      "memory_peak_gb": 1.61,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 44.0,
+        "gpu_memory_used_mb": 7528.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 50.0
+      },
+      "cost_per_request": 0.008283,
+      "cost_per_token": 2.837e-05,
+      "prompt": "Explain how neural networks work. Include: 1) basic concept,..."
+    },
+    {
+      "test_name": "Long Response (500 tokens)",
+      "target_tokens": 500,
+      "actual_tokens": 535,
+      "latency_seconds": 32.42,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 16.5,
+      "memory_peak_gb": 1.61,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 45.0,
+        "gpu_memory_used_mb": 7552.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 53.0
+      },
+      "cost_per_request": 0.016391,
+      "cost_per_token": 3.064e-05,
+      "prompt": "Write a technical article about microservices architecture. ..."
+    },
+    {
+      "test_name": "Very Long Response (1000 tokens)",
+      "target_tokens": 1000,
+      "actual_tokens": 1047,
+      "latency_seconds": 64.23,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 16.3,
+      "memory_peak_gb": 1.61,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 46.0,
+        "gpu_memory_used_mb": 7552.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 58.0
+      },
+      "cost_per_request": 0.032471,
+      "cost_per_token": 3.101e-05,
+      "prompt": "Provide a comprehensive guide to designing a scalable web ap..."
+    }
+  ],
+  "summary": {
+    "avg_latency": 30.1975,
+    "avg_ttft": 0.015,
+    "avg_throughput": 16.6525,
+    "total_tokens": 1998,
+    "total_time": 120.79,
+    "total_cost": 0.061065999999999995,
+    "cost_per_1m_tokens": 30.56356356356356
+  }
+}
+{
+  "timestamp": "2025-12-01T23:26:12.424082",
+  "framework": "transformers",
+  "cost_per_hour": 1.82,
+  "system_info": {
+    "platform": "Linux",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "ram_gb": 15.62,
+    "python_version": "3.10.12",
+    "gpu": "NVIDIA L4",
+    "gpu_memory_gb": 21.96
+  },
+  "results": [
+    {
+      "test_name": "Short Response (100 tokens)",
+      "target_tokens": 100,
+      "actual_tokens": 124,
+      "latency_seconds": 8.2,
+      "ttft_seconds": 0.1,
+      "throughput_tokens_per_sec": 15.13,
+      "memory_peak_gb": 2.15,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 43.0,
+        "gpu_memory_used_mb": 7500.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 49.0
+      },
+      "cost_per_request": 0.004144,
+      "cost_per_token": 3.342e-05,
+      "prompt": "List 5 benefits of cloud computing. Be concise, use exactly ..."
+    },
+    {
+      "test_name": "Medium Response (250 tokens)",
+      "target_tokens": 250,
+      "actual_tokens": 292,
+      "latency_seconds": 16.25,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 17.97,
+      "memory_peak_gb": 2.16,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 46.0,
+        "gpu_memory_used_mb": 7528.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 52.0
+      },
+      "cost_per_request": 0.008213,
+      "cost_per_token": 2.813e-05,
+      "prompt": "Explain how neural networks work. Include: 1) basic concept,..."
+    },
+    {
+      "test_name": "Long Response (500 tokens)",
+      "target_tokens": 500,
+      "actual_tokens": 535,
+      "latency_seconds": 32.45,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 16.49,
+      "memory_peak_gb": 2.16,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 45.0,
+        "gpu_memory_used_mb": 7552.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 56.0
+      },
+      "cost_per_request": 0.016403,
+      "cost_per_token": 3.066e-05,
+      "prompt": "Write a technical article about microservices architecture. ..."
+    },
+    {
+      "test_name": "Very Long Response (1000 tokens)",
+      "target_tokens": 1000,
+      "actual_tokens": 1047,
+      "latency_seconds": 64.42,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 16.25,
+      "memory_peak_gb": 2.16,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 45.0,
+        "gpu_memory_used_mb": 7552.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 58.0
+      },
+      "cost_per_request": 0.032569,
+      "cost_per_token": 3.111e-05,
+      "prompt": "Provide a comprehensive guide to designing a scalable web ap..."
+    }
+  ],
+  "summary": {
+    "avg_latency": 30.330000000000002,
+    "avg_ttft": 0.025,
+    "avg_throughput": 16.46,
+    "total_tokens": 1998,
+    "total_time": 121.32000000000001,
+    "total_cost": 0.061329,
+    "cost_per_1m_tokens": 30.695195195195197
+  }
+}
+{
+  "timestamp": "2025-12-01T23:30:37.371731",
+  "framework": "transformers",
+  "cost_per_hour": 1.82,
+  "system_info": {
+    "platform": "Linux",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "ram_gb": 15.62,
+    "python_version": "3.10.12",
+    "gpu": "NVIDIA L4",
+    "gpu_memory_gb": 21.96
+  },
+  "results": [
+    {
+      "test_name": "Short Response (100 tokens)",
+      "target_tokens": 100,
+      "actual_tokens": 124,
+      "latency_seconds": 7.63,
+      "ttft_seconds": 0.05,
+      "throughput_tokens_per_sec": 16.25,
+      "memory_peak_gb": 2.24,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 45.0,
+        "gpu_memory_used_mb": 7500.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 46.0
+      },
+      "cost_per_request": 0.003859,
+      "cost_per_token": 3.112e-05,
+      "prompt": "List 5 benefits of cloud computing. Be concise, use exactly ..."
+    },
+    {
+      "test_name": "Medium Response (250 tokens)",
+      "target_tokens": 250,
+      "actual_tokens": 292,
+      "latency_seconds": 16.07,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 18.17,
+      "memory_peak_gb": 2.24,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 46.0,
+        "gpu_memory_used_mb": 7528.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 49.0
+      },
+      "cost_per_request": 0.008124,
+      "cost_per_token": 2.782e-05,
+      "prompt": "Explain how neural networks work. Include: 1) basic concept,..."
+    },
+    {
+      "test_name": "Long Response (500 tokens)",
+      "target_tokens": 500,
+      "actual_tokens": 535,
+      "latency_seconds": 32.06,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 16.69,
+      "memory_peak_gb": 2.24,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 47.0,
+        "gpu_memory_used_mb": 7552.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 53.0
+      },
+      "cost_per_request": 0.01621,
+      "cost_per_token": 3.03e-05,
+      "prompt": "Write a technical article about microservices architecture. ..."
+    },
+    {
+      "test_name": "Very Long Response (1000 tokens)",
+      "target_tokens": 1000,
+      "actual_tokens": 1047,
+      "latency_seconds": 63.73,
+      "ttft_seconds": 0.0,
+      "throughput_tokens_per_sec": 16.43,
+      "memory_peak_gb": 2.24,
+      "gpu_metrics": {
+        "gpu_utilization_percent": 46.0,
+        "gpu_memory_used_mb": 7552.0,
+        "gpu_memory_total_mb": 23034.0,
+        "gpu_temperature_c": 58.0
+      },
+      "cost_per_request": 0.03222,
+      "cost_per_token": 3.077e-05,
+      "prompt": "Provide a comprehensive guide to designing a scalable web ap..."
+    }
+  ],
+  "summary": {
+    "avg_latency": 29.872500000000002,
+    "avg_ttft": 0.0125,
+    "avg_throughput": 16.884999999999998,
+    "total_tokens": 1998,
+    "total_time": 119.49000000000001,
+    "total_cost": 0.060412999999999994,
+    "cost_per_1m_tokens": 30.236736736736734
+  }
+}
